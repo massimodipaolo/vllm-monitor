@@ -26,6 +26,26 @@ node dist/cli.js --json                   # one reading, for scripts
 `node dist/cli.js --help` lists the options. Views: `1`-`6`. Keys: `↑` `↓` select, `Enter` opens the row, `Esc` goes back, `/` filter, `Space` freeze, `t` theme, `?` help, `q` quit.
 Themes: `vllm` (default), `violet`, and `light` for terminals with a light background.
 
+### Install the `vllm-monitor` command
+
+To run it from any folder, build it and link it globally, once, from the project folder:
+
+```bash
+pnpm install && pnpm build
+pnpm add -g .
+```
+
+If pnpm says it has no global bin directory, run `pnpm setup` and open a new terminal. Then `vllm-monitor` replaces `node dist/cli.js` in every command of this page:
+
+```bash
+vllm-monitor
+vllm-monitor http://192.0.2.10:8000
+vllm-monitor serve
+```
+
+The command is a link to the project folder and runs the compiled code: after a change or a `git pull`, run `pnpm install && pnpm build` again. If you move or rename the folder, run
+`pnpm add -g .` again from there. To uninstall: `pnpm remove -g vllm-monitor`.
+
 ### Keep the monitor out of vLLM's log
 
 The monitor reads `/metrics` once a second, and vLLM logs each call. Start vLLM with this option to leave them out:
