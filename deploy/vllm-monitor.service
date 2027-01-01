@@ -1,0 +1,40 @@
+# Installed by deploy/install.sh. Settings are in /etc/vllm-monitor/env.
+[Unit]
+Description=vLLM monitor (web dashboard and readings)
+Documentation=https://github.com/massimodipaolo/vllm-monitor
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+EnvironmentFile=/etc/vllm-monitor/env
+ExecStart=/opt/vllm-monitor/node /opt/vllm-monitor/dist/cli.js serve $VLLM_MONITOR_ARGS
+Restart=always
+RestartSec=5
+
+# A user that exists only while the service runs. It may write nothing.
+DynamicUser=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+NoNewPrivileges=yes
+CapabilityBoundingSet=
+ProtectControlGroups=yes
+ProtectHostname=yes
+ProtectKernelLogs=yes
+ProtectKernelModules=yes
+ProtectKernelTunables=yes
+LockPersonality=yes
+RestrictNamespaces=yes
+RestrictRealtime=yes
+RestrictSUIDSGID=yes
+# Netlink: the list of network addresses.
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX AF_NETLINK
+SystemCallArchitectures=native
+SystemCallFilter=@system-service
+SystemCallErrorNumber=EPERM
+# Left out on purpose: PrivateDevices, DevicePolicy and ProtectClock (it implies a list of devices) would hide the GPU from nvidia-smi,
+# ProtectProc the vLLM processes, and MemoryDenyWriteExecute stops Node's compiler.
+MemoryMax=512M
+
+[Install]
+WantedBy=multi-user.target

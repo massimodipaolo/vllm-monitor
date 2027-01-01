@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1136.8 552" width="1136.8" height="552" role="img" aria-label="vllm-monitor, Queue view with sample data" font-family="ui-monospace,'Cascadia Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="14">
+<rect width="1136.8" height="552" rx="10" fill="#0C0C0C"/>
+<path fill="#1F1F1F" d="M0 34V10a10 10 0 0 1 10-10H1126.8a10 10 0 0 1 10 10V34z"/>
+<circle cx="20" cy="17" r="6" fill="#FF5F57"/><circle cx="40" cy="17" r="6" fill="#FEBC2E"/><circle cx="60" cy="17" r="6" fill="#28C840"/>
+<text x="568.4" y="22" text-anchor="middle" font-size="12.5" fill="#CCCCCC" opacity=".7">vllm-monitor</text>
+<path fill="rgb(124,199,255)" d="M14 42h151.4v20H14z"/>
+<text x="22.4" y="56.5" fill="rgb(12,12,12)" font-weight="700" textLength="134.4" lengthAdjust="spacingAndGlyphs">(•&gt; VLLM MONITOR</text>
+<text x="182" y="56.5" fill="#CCCCCC" font-weight="700" textLength="226.8" lengthAdjust="spacingAndGlyphs">local http://127.0.0.1:8000</text>
+<text x="434" y="56.5" fill="#CCCCCC" font-weight="700" textLength="411.6" lengthAdjust="spacingAndGlyphs">Qwen/Qwen3-Coder-30B-A3B-Instruct-FP8, sql-helper</text>
+<text x="946.4" y="56.5" fill="rgb(52,211,153)" textLength="100.8" lengthAdjust="spacingAndGlyphs">● Generating</text>
+<text x="1072.4" y="56.5" fill="rgb(52,211,153)" font-weight="700" textLength="50.4" lengthAdjust="spacingAndGlyphs">[LIVE]</text>
+<text x="14" y="76.5" fill="#CCCCCC" textLength="84" lengthAdjust="spacingAndGlyphs">1 Overview</text>
+<text x="114.8" y="76.5" fill="#CCCCCC" font-weight="700" textLength="75.6" lengthAdjust="spacingAndGlyphs">[2 Queue]</text>
+<text x="207.2" y="76.5" fill="#CCCCCC" textLength="84" lengthAdjust="spacingAndGlyphs">3 Requests</text>
+<text x="308" y="76.5" fill="#CCCCCC" textLength="58.8" lengthAdjust="spacingAndGlyphs">4 Times</text>
+<text x="383.6" y="76.5" fill="#CCCCCC" textLength="67.2" lengthAdjust="spacingAndGlyphs">5 Models</text>
+<text x="467.6" y="76.5" fill="#CCCCCC" textLength="84" lengthAdjust="spacingAndGlyphs">6 Hardware</text>
+<path fill="none" stroke="#CCCCCC" opacity=".6" d="M14 82m0 10h1108.8"/>
+<text x="14" y="116.5" fill="#CCCCCC" font-weight="700" textLength="42" lengthAdjust="spacingAndGlyphs">Queue</text>
+<text x="14" y="136.5" fill="#CCCCCC" opacity=".6" textLength="58.8" lengthAdjust="spacingAndGlyphs">running</text>
+<text x="198.8" y="136.5" fill="#CCCCCC" textLength="8.4" lengthAdjust="spacingAndGlyphs">6</text>
+<text x="14" y="156.5" fill="#CCCCCC" opacity=".6" textLength="58.8" lengthAdjust="spacingAndGlyphs">waiting</text>
+<text x="198.8" y="156.5" fill="rgb(245,197,107)" textLength="8.4" lengthAdjust="spacingAndGlyphs">1</text>
+<text x="232.4" y="156.5" fill="rgb(245,197,107)" textLength="84" lengthAdjust="spacingAndGlyphs">1 for room</text>
+<text x="14" y="176.5" fill="#CCCCCC" opacity=".6" textLength="84" lengthAdjust="spacingAndGlyphs">pushed out</text>
+<text x="198.8" y="176.5" fill="rgb(245,197,107)" textLength="109.2" lengthAdjust="spacingAndGlyphs">3 since start</text>
+<text x="333.2" y="176.5" fill="rgb(245,197,107)" textLength="302.4" lengthAdjust="spacingAndGlyphs">for lack of cache, and started again</text>
+<text x="14" y="216.5" fill="#CCCCCC" font-weight="700" textLength="42" lengthAdjust="spacingAndGlyphs">Cache</text>
+<text x="14" y="236.5" fill="#CCCCCC" opacity=".6" textLength="50.4" lengthAdjust="spacingAndGlyphs">in use</text>
+<path fill="rgb(52,211,153)" d="M198.8 224h294v15H198.8z"/>
+<path fill="#CCCCCC" opacity=".18" d="M492.8 224h210v15H492.8z"/>
+<text x="728" y="236.5" fill="#CCCCCC" textLength="25.2" lengthAdjust="spacingAndGlyphs">58%</text>
+<text x="770" y="236.5" fill="#CCCCCC" opacity=".6" textLength="159.6" lengthAdjust="spacingAndGlyphs">by running requests</text>
+<text x="14" y="256.5" fill="#CCCCCC" opacity=".6" textLength="33.6" lengthAdjust="spacingAndGlyphs">size</text>
+<text x="198.8" y="256.5" fill="#CCCCCC" textLength="92.4" lengthAdjust="spacingAndGlyphs">812K tokens</text>
+<text x="316.4" y="256.5" fill="#CCCCCC" textLength="361.2" lengthAdjust="spacingAndGlyphs">room for 3.1 requests of the longest length</text>
+<text x="14" y="276.5" fill="#CCCCCC" opacity=".6" textLength="109.2" lengthAdjust="spacingAndGlyphs">prompt reused</text>
+<path fill="rgb(52,211,153)" d="M198.8 264h470.4v15H198.8z"/>
+<path fill="#CCCCCC" opacity=".18" d="M669.2 264h33.6v15H669.2z"/>
+<text x="728" y="276.5" fill="#CCCCCC" textLength="25.2" lengthAdjust="spacingAndGlyphs">94%</text>
+<text x="770" y="276.5" fill="#CCCCCC" opacity=".6" textLength="92.4" lengthAdjust="spacingAndGlyphs">last 10 min</text>
+<path fill="rgb(52,211,153)" d="M198.8 284h470.4v15H198.8z"/>
+<path fill="#CCCCCC" opacity=".18" d="M669.2 284h33.6v15H669.2z"/>
+<text x="728" y="296.5" fill="#CCCCCC" textLength="25.2" lengthAdjust="spacingAndGlyphs">93%</text>
+<text x="770" y="296.5" fill="#CCCCCC" opacity=".6" textLength="92.4" lengthAdjust="spacingAndGlyphs">since start</text>
+<text x="14" y="336.5" fill="#CCCCCC" font-weight="700" textLength="168" lengthAdjust="spacingAndGlyphs">Speculative decoding</text>
+<text x="14" y="356.5" fill="#CCCCCC" opacity=".6" textLength="126" lengthAdjust="spacingAndGlyphs">1st guess right</text>
+<path fill="rgb(90,169,255)" d="M198.8 344h386.4v15H198.8z"/>
+<path fill="#CCCCCC" opacity=".18" d="M585.2 344h117.6v15H585.2z"/>
+<text x="728" y="356.5" fill="#CCCCCC" textLength="25.2" lengthAdjust="spacingAndGlyphs">76%</text>
+<text x="770" y="356.5" fill="#CCCCCC" opacity=".6" textLength="92.4" lengthAdjust="spacingAndGlyphs">last 10 min</text>
+<text x="14" y="376.5" fill="#CCCCCC" opacity=".6" textLength="126" lengthAdjust="spacingAndGlyphs">2nd guess right</text>
+<path fill="rgb(90,169,255)" d="M198.8 364h285.6v15H198.8z"/>
+<path fill="#CCCCCC" opacity=".18" d="M484.4 364h218.4v15H484.4z"/>
+<text x="728" y="376.5" fill="#CCCCCC" textLength="25.2" lengthAdjust="spacingAndGlyphs">57%</text>
+<text x="14" y="396.5" fill="#CCCCCC" opacity=".6" textLength="126" lengthAdjust="spacingAndGlyphs">3rd guess right</text>
+<path fill="rgb(90,169,255)" d="M198.8 384h193.2v15H198.8z"/>
+<path fill="#CCCCCC" opacity=".18" d="M392 384h310.8v15H392z"/>
+<text x="728" y="396.5" fill="#CCCCCC" textLength="25.2" lengthAdjust="spacingAndGlyphs">38%</text>
+<text x="14" y="416.5" fill="#CCCCCC" opacity=".6" textLength="142.8" lengthAdjust="spacingAndGlyphs">all guesses right</text>
+<path fill="rgb(90,169,255)" d="M198.8 404h285.6v15H198.8z"/>
+<path fill="#CCCCCC" opacity=".18" d="M484.4 404h218.4v15H484.4z"/>
+<text x="728" y="416.5" fill="#CCCCCC" textLength="25.2" lengthAdjust="spacingAndGlyphs">57%</text>
+<text x="14" y="536.5" fill="#CCCCCC" opacity=".6" textLength="75.6" lengthAdjust="spacingAndGlyphs">1-6 views</text>
+<text x="114.8" y="536.5" fill="#CCCCCC" opacity=".6" textLength="75.6" lengthAdjust="spacingAndGlyphs">↑↓ select</text>
+<text x="215.6" y="536.5" fill="#CCCCCC" opacity=".6" textLength="84" lengthAdjust="spacingAndGlyphs">Enter open</text>
+<text x="324.8" y="536.5" fill="#CCCCCC" opacity=".6" textLength="67.2" lengthAdjust="spacingAndGlyphs">/ filter</text>
+<text x="417.2" y="536.5" fill="#CCCCCC" opacity=".6" textLength="100.8" lengthAdjust="spacingAndGlyphs">Space freeze</text>
+<text x="543.2" y="536.5" fill="#CCCCCC" opacity=".6" textLength="50.4" lengthAdjust="spacingAndGlyphs">? help</text>
+<text x="618.8" y="536.5" fill="#CCCCCC" opacity=".6" textLength="50.4" lengthAdjust="spacingAndGlyphs">q quit</text>
+</svg>

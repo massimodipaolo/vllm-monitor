@@ -1,0 +1,42 @@
+{
+  "name": "vllm-monitor",
+  "version": "0.1.0",
+  "description": "Live terminal and web monitor for vLLM: queue, cache reuse, token speed, requests and hardware, locally or over HTTP",
+  "type": "module",
+  "bin": {
+    "vllm-monitor": "dist/cli.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "tsx src/cli.tsx",
+    "build": "tsc -p tsconfig.build.json",
+    "start": "node dist/cli.js",
+    "serve": "node dist/cli.js serve",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:coverage": "vitest run --coverage",
+    "deps:update": "pnpm update --latest && pnpm typecheck && pnpm build && pnpm test:coverage && pnpm audit",
+    "screenshots": "tsx scripts/screenshots.tsx",
+    "prepare": "git config core.hooksPath .githooks || exit 0"
+  },
+  "private": true,
+  "license": "MIT",
+  "dependencies": {
+    "ink": "^8.0.0",
+    "react": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@vitest/coverage-v8": "^5.1.2",
+    "ink-testing-library": "^4.0.0",
+    "tsx": "^4.23.18",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
+  }
+}

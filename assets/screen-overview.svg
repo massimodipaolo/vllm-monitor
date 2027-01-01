@@ -1,0 +1,321 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1136.8 732" width="1136.8" height="732" role="img" aria-label="vllm-monitor, Overview view with sample data" font-family="ui-monospace,'Cascadia Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="14">
+<rect width="1136.8" height="732" rx="10" fill="#0C0C0C"/>
+<path fill="#1F1F1F" d="M0 34V10a10 10 0 0 1 10-10H1126.8a10 10 0 0 1 10 10V34z"/>
+<circle cx="20" cy="17" r="6" fill="#FF5F57"/><circle cx="40" cy="17" r="6" fill="#FEBC2E"/><circle cx="60" cy="17" r="6" fill="#28C840"/>
+<text x="568.4" y="22" text-anchor="middle" font-size="12.5" fill="#CCCCCC" opacity=".7">vllm-monitor</text>
+<path fill="rgb(124,199,255)" d="M14 42h151.4v20H14z"/>
+<text x="22.4" y="56.5" fill="rgb(12,12,12)" font-weight="700" textLength="134.4" lengthAdjust="spacingAndGlyphs">(•&gt; VLLM MONITOR</text>
+<text x="182" y="56.5" fill="#CCCCCC" font-weight="700" textLength="226.8" lengthAdjust="spacingAndGlyphs">local http://127.0.0.1:8000</text>
+<text x="434" y="56.5" fill="#CCCCCC" font-weight="700" textLength="411.6" lengthAdjust="spacingAndGlyphs">Qwen/Qwen3-Coder-30B-A3B-Instruct-FP8, sql-helper</text>
+<text x="946.4" y="56.5" fill="rgb(52,211,153)" textLength="100.8" lengthAdjust="spacingAndGlyphs">● Generating</text>
+<text x="1072.4" y="56.5" fill="rgb(52,211,153)" font-weight="700" textLength="50.4" lengthAdjust="spacingAndGlyphs">[LIVE]</text>
+<text x="14" y="76.5" fill="#CCCCCC" font-weight="700" textLength="100.8" lengthAdjust="spacingAndGlyphs">[1 Overview]</text>
+<text x="131.6" y="76.5" fill="#CCCCCC" textLength="58.8" lengthAdjust="spacingAndGlyphs">2 Queue</text>
+<text x="207.2" y="76.5" fill="#CCCCCC" textLength="84" lengthAdjust="spacingAndGlyphs">3 Requests</text>
+<text x="308" y="76.5" fill="#CCCCCC" textLength="58.8" lengthAdjust="spacingAndGlyphs">4 Times</text>
+<text x="383.6" y="76.5" fill="#CCCCCC" textLength="67.2" lengthAdjust="spacingAndGlyphs">5 Models</text>
+<text x="467.6" y="76.5" fill="#CCCCCC" textLength="84" lengthAdjust="spacingAndGlyphs">6 Hardware</text>
+<path fill="none" stroke="#CCCCCC" opacity=".6" d="M14 82m0 10h1108.8"/>
+<text x="14" y="116.5" fill="#CCCCCC" font-weight="700" textLength="33.6" lengthAdjust="spacingAndGlyphs">vLLM</text>
+<text x="123.2" y="116.5" fill="#CCCCCC" opacity=".6" textLength="33.6" lengthAdjust="spacingAndGlyphs">Idle</text>
+<text x="173.6" y="116.5" fill="#CCCCCC" opacity=".6" textLength="58.8" lengthAdjust="spacingAndGlyphs">Reading</text>
+<text x="249.2" y="116.5" fill="rgb(52,211,153)" textLength="100.8" lengthAdjust="spacingAndGlyphs">[Generating]</text>
+<text x="954.8" y="116.5" fill="#CCCCCC" opacity=".6" textLength="168" lengthAdjust="spacingAndGlyphs">6 running, 1 waiting</text>
+<text x="14" y="136.5" fill="#CCCCCC" font-weight="700" textLength="92.4" lengthAdjust="spacingAndGlyphs">Since start</text>
+<text x="123.2" y="136.5" fill="#CCCCCC" textLength="378" lengthAdjust="spacingAndGlyphs">1,284 requests, 14 length, 8 abort, 2 refused</text>
+<text x="526.4" y="136.5" fill="#CCCCCC" textLength="226.8" lengthAdjust="spacingAndGlyphs">61.4M tokens in, 93% reused</text>
+<text x="778.4" y="136.5" fill="#CCCCCC" textLength="67.2" lengthAdjust="spacingAndGlyphs">742K out</text>
+<text x="870.8" y="136.5" fill="#CCCCCC" textLength="67.2" lengthAdjust="spacingAndGlyphs">up 7h24m</text>
+<text x="14" y="156.5" fill="#CCCCCC" font-weight="700" textLength="92.4" lengthAdjust="spacingAndGlyphs">Last 10 min</text>
+<text x="123.2" y="156.5" fill="#CCCCCC" textLength="176.4" lengthAdjust="spacingAndGlyphs">71 requests, 1 length</text>
+<text x="324.8" y="156.5" fill="#CCCCCC" textLength="218.4" lengthAdjust="spacingAndGlyphs">4.2M tokens in, 94% reused</text>
+<text x="568.4" y="156.5" fill="#CCCCCC" textLength="58.8" lengthAdjust="spacingAndGlyphs">41K out</text>
+<text x="14" y="176.5" fill="rgb(245,197,107)" textLength="436.8" lengthAdjust="spacingAndGlyphs">! 1 waiting: more requests than vLLM can run at once</text>
+<path fill="none" stroke="#CCCCCC" opacity=".6" d="M14 202m4.2 20v-6q0 -4 4.2 -4"/>
+<path fill="none" stroke="#CCCCCC" opacity=".6" d="M22.4 202m0 10h8.4"/>
+<path fill="none" stroke="#CCCCCC" opacity=".6" d="M106.4 202m0 10h168"/>
+<path fill="none" stroke="#CCCCCC" opacity=".6" d="M274.4 202m4.2 20v-6q0 -4 -4.2 -4"/>
+<text x="39.2" y="216.5" fill="#CCCCCC" opacity=".6" textLength="58.8" lengthAdjust="spacingAndGlyphs">Writing</text>
+<path fill="none" stroke="#CCCCCC" opacity=".6" d="M291.2 202m4.2 20v-6q0 -4 4.2 -4"/>
+<path fill="none" stroke="#CCCCCC" opacity=".6" d="M299.6 202m0 10h8.4"/>
+<path fill="none" stroke="#CCCCCC" opacity=".6" d="M383.6 202m0 10h168"/>
+<path fill="none" stroke="#CCCCCC" opacity=".6" d="M551.6 202m4.2 20v-6q0 -4 -4.2 -4"/>
+<text x="316.4" y="216.5" fill="#CCCCCC" opacity=".6" textLength="58.8" lengthAdjust="spacingAndGlyphs">Reading</text>
+<path fill="none" stroke="#CCCCCC" opacity=".6" d="M568.4 202m4.2 20v-6q0 -4 4.2 -4"/>
+<path fill="none" stroke="#CCCCCC" opacity=".6" d="M576.8 202m0 10h8.4"/>
+<path fill="none" stroke="#CCCCCC" opacity=".6" d="M660.8 202m0 10h168"/>
+<path fill="none" stroke="#CCCCCC" opacity=".6" d="M828.8 202m4.2 20v-6q0 -4 -4.2 -4"/>
+<text x="593.6" y="216.5" fill="#CCCCCC" opacity=".6" textLength="58.8" lengthAdjust="spacingAndGlyphs">Running</text>
+<path fill="none" stroke="#CCCCCC" opacity=".6" d="M845.6 202m4.2 20v-6q0 -4 4.2 -4"/>
+<path fill="none" stroke="#CCCCCC" opacity=".6" d="M854 202m0 10h8.4"/>
+<path fill="none" stroke="#CCCCCC" opacity=".6" d="M938 202m0 10h168"/>
+<path fill="none" stroke="#CCCCCC" opacity=".6" d="M1106 202m4.2 20v-6q0 -4 -4.2 -4"/>
+<text x="870.8" y="216.5" fill="#CCCCCC" opacity=".6" textLength="58.8" lengthAdjust="spacingAndGlyphs">Waiting</text>
+<path fill="none" stroke="#CCCCCC" opacity=".6" d="M14 222m4.2 0v20"/>
+<text x="30.8" y="236.5" fill="#CCCCCC" font-weight="700" textLength="92.4" lengthAdjust="spacingAndGlyphs">312.4 tok/s</text>
+<path fill="none" stroke="#CCCCCC" opacity=".6" d="M274.4 222m4.2 0v20"/>
+<path fill="none" stroke="#CCCCCC" opacity=".6" d="M291.2 222m4.2 0v20"/>
+<text x="308" y="236.5" fill="#CCCCCC" font-weight="700" textLength="92.4" lengthAdjust="spacingAndGlyphs">2,180 tok/s</text>
+<path fill="none" stroke="#CCCCCC" opacity=".6" d="M551.6 222m4.2 0v20"/>
+<path fill="none" stroke="#CCCCCC" opacity=".6" d="M568.4 222m4.2 0v20"/>
+<text x="585.2" y="236.5" fill="#CCCCCC" font-weight="700" textLength="8.4" lengthAdjust="spacingAndGlyphs">6</text>
+<path fill="none" stroke="#CCCCCC" opacity=".6" d="M828.8 222m4.2 0v20"/>
+<path fill="none" stroke="#CCCCCC" opacity=".6" d="M845.6 222m4.2 0v20"/>
+<text x="862.4" y="236.5" fill="#CCCCCC" font-weight="700" textLength="8.4" lengthAdjust="spacingAndGlyphs">1</text>
+<path fill="none" stroke="#CCCCCC" opacity=".6" d="M1106 222m4.2 0v20"/>
+<path fill="none" stroke="#CCCCCC" opacity=".6" d="M14 242m4.2 0v20"/>
+<text x="30.8" y="256.5" fill="#CCCCCC" opacity=".6" textLength="100.8" lengthAdjust="spacingAndGlyphs">6 x 52.1 avg</text>
+<path fill="none" stroke="#CCCCCC" opacity=".6" d="M274.4 242m4.2 0v20"/>
+<path fill="none" stroke="#CCCCCC" opacity=".6" d="M291.2 242m4.2 0v20"/>
+<text x="308" y="256.5" fill="#CCCCCC" opacity=".6" textLength="193.2" lengthAdjust="spacingAndGlyphs">without the cached part</text>
+<path fill="none" stroke="#CCCCCC" opacity=".6" d="M551.6 242m4.2 0v20"/>
+<path fill="none" stroke="#CCCCCC" opacity=".6" d="M568.4 242m4.2 0v20"/>
+<text x="585.2" y="256.5" fill="#CCCCCC" opacity=".6" textLength="67.2" lengthAdjust="spacingAndGlyphs">requests</text>
+<path fill="none" stroke="#CCCCCC" opacity=".6" d="M828.8 242m4.2 0v20"/>
+<path fill="none" stroke="#CCCCCC" opacity=".6" d="M845.6 242m4.2 0v20"/>
+<text x="862.4" y="256.5" fill="#CCCCCC" opacity=".6" textLength="84" lengthAdjust="spacingAndGlyphs">1 for room</text>
+<path fill="none" stroke="#CCCCCC" opacity=".6" d="M1106 242m4.2 0v20"/>
+<path fill="none" stroke="#CCCCCC" opacity=".6" d="M14 262m4.2 0v20"/>
+<path fill="rgb(52,211,153)" d="M30.8 264h67.2v15H30.8z"/>
+<path fill="rgb(52,211,153)" d="M98 279v-13.13h8.4V279zM106.4 279v-13.13h8.4V279zM114.8 279v-13.13h8.4V279zM123.2 279v-13.13h8.4V279zM131.6 279v-13.13h8.4V279zM140 279v-13.13h8.4V279zM148.4 279v-13.13h8.4V279zM156.8 279v-13.13h8.4V279zM165.2 279v-13.13h8.4V279zM173.6 279v-13.13h8.4V279zM182 279v-11.25h8.4V279zM190.4 279v-11.25h8.4V279zM198.8 279v-11.25h8.4V279zM207.2 279v-11.25h8.4V279zM215.6 279v-11.25h8.4V279zM224 279v-11.25h8.4V279zM232.4 279v-13.13h8.4V279zM240.8 279v-13.13h8.4V279zM249.2 279v-13.13h8.4V279zM257.6 279v-13.13h8.4V279z"/>
+<path fill="none" stroke="#CCCCCC" opacity=".6" d="M274.4 262m4.2 0v20"/>
+<path fill="none" stroke="#CCCCCC" opacity=".6" d="M291.2 262m4.2 0v20"/>
+<path fill="rgb(90,169,255)" d="M308 264h16.8v15H308z"/>
+<path fill="rgb(90,169,255)" d="M324.8 279v-13.13h8.4V279zM333.2 279v-11.25h8.4V279zM341.6 279v-9.38h8.4V279zM350 279v-7.5h8.4V279zM358.4 279v-7.5h8.4V279zM366.8 279v-7.5h8.4V279zM375.2 279v-7.5h8.4V279zM383.6 279v-9.38h8.4V279zM392 279v-9.38h8.4V279zM400.4 279v-9.38h8.4V279zM408.8 279v-7.5h8.4V279zM417.2 279v-5.63h8.4V279zM425.6 279v-3.75h8.4V279zM434 279v-1.88h8.4V279zM442.4 279v-1.88h8.4V279zM450.8 279v-1.88h8.4V279zM459.2 279v-1.88h8.4V279zM467.6 279v-1.88h8.4V279zM476 279v-5.63h8.4V279zM484.4 279v-7.5h8.4V279zM492.8 279v-9.38h8.4V279zM501.2 279v-9.38h8.4V279zM509.6 279v-9.38h8.4V279zM518 279v-9.38h8.4V279zM526.4 279v-7.5h8.4V279zM534.8 279v-7.5h8.4V279z"/>
+<path fill="none" stroke="#CCCCCC" opacity=".6" d="M551.6 262m4.2 0v20"/>
+<path fill="none" stroke="#CCCCCC" opacity=".6" d="M568.4 262m4.2 0v20"/>
+<path fill="rgb(52,211,153)" d="M753.2 264h8.4v15H753.2z"/>
+<path fill="rgb(52,211,153)" d="M585.2 279v-11.25h8.4V279zM593.6 279v-9.38h8.4V279zM602 279v-9.38h8.4V279zM610.4 279v-9.38h8.4V279zM618.8 279v-11.25h8.4V279zM627.2 279v-11.25h8.4V279zM635.6 279v-11.25h8.4V279zM644 279v-11.25h8.4V279zM652.4 279v-11.25h8.4V279zM660.8 279v-9.38h8.4V279zM669.2 279v-7.5h8.4V279zM677.6 279v-7.5h8.4V279zM686 279v-5.63h8.4V279zM694.4 279v-5.63h8.4V279zM702.8 279v-7.5h8.4V279zM711.2 279v-7.5h8.4V279zM719.6 279v-9.38h8.4V279zM728 279v-11.25h8.4V279zM736.4 279v-13.13h8.4V279zM744.8 279v-13.13h8.4V279z"/>
+<path fill="rgb(52,211,153)" d="M761.6 279v-13.13h8.4V279zM770 279v-13.13h8.4V279zM778.4 279v-13.13h8.4V279zM786.8 279v-11.25h8.4V279zM795.2 279v-11.25h8.4V279zM803.6 279v-11.25h8.4V279zM812 279v-11.25h8.4V279z"/>
+<path fill="none" stroke="#CCCCCC" opacity=".6" d="M828.8 262m4.2 0v20"/>
+<path fill="none" stroke="#CCCCCC" opacity=".6" d="M845.6 262m4.2 0v20"/>
+<path fill="rgb(245,197,107)" d="M980 264h50.4v15H980z"/>
+<path fill="rgb(245,197,107)" d="M862.4 279v-7.5h8.4V279zM870.8 279v-7.5h8.4V279zM879.2 279v-7.5h8.4V279zM887.6 279v-7.5h8.4V279zM896 279v-7.5h8.4V279zM904.4 279v-1.88h8.4V279zM912.8 279v-1.88h8.4V279zM921.2 279v-1.88h8.4V279zM929.6 279v-1.88h8.4V279zM938 279v-1.88h8.4V279zM946.4 279v-1.88h8.4V279zM954.8 279v-1.88h8.4V279zM963.2 279v-7.5h8.4V279zM971.6 279v-7.5h8.4V279z"/>
+<path fill="rgb(245,197,107)" d="M1030.4 279v-7.5h8.4V279zM1038.8 279v-7.5h8.4V279zM1047.2 279v-7.5h8.4V279zM1055.6 279v-7.5h8.4V279zM1064 279v-7.5h8.4V279zM1072.4 279v-7.5h8.4V279zM1080.8 279v-7.5h8.4V279zM1089.2 279v-7.5h8.4V279z"/>
+<path fill="none" stroke="#CCCCCC" opacity=".6" d="M1106 262m4.2 0v20"/>
+<path fill="none" stroke="#CCCCCC" opacity=".6" d="M14 282m4.2 0v6q0 4 4.2 4"/>
+<path fill="none" stroke="#CCCCCC" opacity=".6" d="M22.4 282m0 10h252"/>
+<path fill="none" stroke="#CCCCCC" opacity=".6" d="M274.4 282m4.2 0v6q0 4 -4.2 4"/>
+<path fill="none" stroke="#CCCCCC" opacity=".6" d="M291.2 282m4.2 0v6q0 4 4.2 4"/>
+<path fill="none" stroke="#CCCCCC" opacity=".6" d="M299.6 282m0 10h252"/>
+<path fill="none" stroke="#CCCCCC" opacity=".6" d="M551.6 282m4.2 0v6q0 4 -4.2 4"/>
+<path fill="none" stroke="#CCCCCC" opacity=".6" d="M568.4 282m4.2 0v6q0 4 4.2 4"/>
+<path fill="none" stroke="#CCCCCC" opacity=".6" d="M576.8 282m0 10h252"/>
+<path fill="none" stroke="#CCCCCC" opacity=".6" d="M828.8 282m4.2 0v6q0 4 -4.2 4"/>
+<path fill="none" stroke="#CCCCCC" opacity=".6" d="M845.6 282m4.2 0v6q0 4 4.2 4"/>
+<path fill="none" stroke="#CCCCCC" opacity=".6" d="M854 282m0 10h252"/>
+<path fill="none" stroke="#CCCCCC" opacity=".6" d="M1106 282m4.2 0v6q0 4 -4.2 4"/>
+<path fill="none" stroke="#CCCCCC" opacity=".6" d="M14 302m4.2 20v-6q0 -4 4.2 -4"/>
+<path fill="none" stroke="#CCCCCC" opacity=".6" d="M22.4 302m0 10h8.4"/>
+<path fill="none" stroke="#CCCCCC" opacity=".6" d="M148.4 302m0 10h126"/>
+<path fill="none" stroke="#CCCCCC" opacity=".6" d="M274.4 302m4.2 20v-6q0 -4 -4.2 -4"/>
+<text x="39.2" y="316.5" fill="#CCCCCC" opacity=".6" textLength="100.8" lengthAdjust="spacingAndGlyphs">Cache in use</text>
+<path fill="none" stroke="#CCCCCC" opacity=".6" d="M291.2 302m4.2 20v-6q0 -4 4.2 -4"/>
+<path fill="none" stroke="#CCCCCC" opacity=".6" d="M299.6 302m0 10h8.4"/>
+<path fill="none" stroke="#CCCCCC" opacity=".6" d="M434 302m0 10h117.6"/>
+<path fill="none" stroke="#CCCCCC" opacity=".6" d="M551.6 302m4.2 20v-6q0 -4 -4.2 -4"/>
+<text x="316.4" y="316.5" fill="#CCCCCC" opacity=".6" textLength="109.2" lengthAdjust="spacingAndGlyphs">Prompt reused</text>
+<path fill="none" stroke="#CCCCCC" opacity=".6" d="M568.4 302m4.2 20v-6q0 -4 4.2 -4"/>
+<path fill="none" stroke="#CCCCCC" opacity=".6" d="M576.8 302m0 10h8.4"/>
+<path fill="none" stroke="#CCCCCC" opacity=".6" d="M669.2 302m0 10h159.6"/>
+<path fill="none" stroke="#CCCCCC" opacity=".6" d="M828.8 302m4.2 20v-6q0 -4 -4.2 -4"/>
+<text x="593.6" y="316.5" fill="#CCCCCC" opacity=".6" textLength="67.2" lengthAdjust="spacingAndGlyphs">GPU load</text>
+<path fill="none" stroke="#CCCCCC" opacity=".6" d="M845.6 302m4.2 20v-6q0 -4 4.2 -4"/>
+<path fill="none" stroke="#CCCCCC" opacity=".6" d="M854 302m0 10h8.4"/>
+<path fill="none" stroke="#CCCCCC" opacity=".6" d="M912.8 302m0 10h193.2"/>
+<path fill="none" stroke="#CCCCCC" opacity=".6" d="M1106 302m4.2 20v-6q0 -4 -4.2 -4"/>
+<text x="870.8" y="316.5" fill="#CCCCCC" opacity=".6" textLength="33.6" lengthAdjust="spacingAndGlyphs">VRAM</text>
+<path fill="none" stroke="#CCCCCC" opacity=".6" d="M14 322m4.2 0v20"/>
+<text x="30.8" y="336.5" fill="#CCCCCC" font-weight="700" textLength="25.2" lengthAdjust="spacingAndGlyphs">58%</text>
+<path fill="none" stroke="#CCCCCC" opacity=".6" d="M274.4 322m4.2 0v20"/>
+<path fill="none" stroke="#CCCCCC" opacity=".6" d="M291.2 322m4.2 0v20"/>
+<text x="308" y="336.5" fill="#CCCCCC" font-weight="700" textLength="25.2" lengthAdjust="spacingAndGlyphs">94%</text>
+<path fill="none" stroke="#CCCCCC" opacity=".6" d="M551.6 322m4.2 0v20"/>
+<path fill="none" stroke="#CCCCCC" opacity=".6" d="M568.4 322m4.2 0v20"/>
+<text x="585.2" y="336.5" fill="#CCCCCC" font-weight="700" textLength="33.6" lengthAdjust="spacingAndGlyphs">97 %</text>
+<path fill="none" stroke="#CCCCCC" opacity=".6" d="M828.8 322m4.2 0v20"/>
+<path fill="none" stroke="#CCCCCC" opacity=".6" d="M845.6 322m4.2 0v20"/>
+<text x="862.4" y="336.5" fill="#CCCCCC" font-weight="700" textLength="100.8" lengthAdjust="spacingAndGlyphs">42.8 / 48 GB</text>
+<path fill="none" stroke="#CCCCCC" opacity=".6" d="M1106 322m4.2 0v20"/>
+<path fill="none" stroke="#CCCCCC" opacity=".6" d="M14 342m4.2 0v20"/>
+<text x="30.8" y="356.5" fill="#CCCCCC" opacity=".6" textLength="117.6" lengthAdjust="spacingAndGlyphs">of 812K tokens</text>
+<path fill="none" stroke="#CCCCCC" opacity=".6" d="M274.4 342m4.2 0v20"/>
+<path fill="none" stroke="#CCCCCC" opacity=".6" d="M291.2 342m4.2 0v20"/>
+<text x="308" y="356.5" fill="#CCCCCC" opacity=".6" textLength="92.4" lengthAdjust="spacingAndGlyphs">last 10 min</text>
+<path fill="none" stroke="#CCCCCC" opacity=".6" d="M551.6 342m4.2 0v20"/>
+<path fill="none" stroke="#CCCCCC" opacity=".6" d="M568.4 342m4.2 0v20"/>
+<text x="585.2" y="356.5" fill="#CCCCCC" opacity=".6" textLength="218.4" lengthAdjust="spacingAndGlyphs">NVIDIA GeForce RTX 4090 +1</text>
+<path fill="none" stroke="#CCCCCC" opacity=".6" d="M828.8 342m4.2 0v20"/>
+<path fill="none" stroke="#CCCCCC" opacity=".6" d="M845.6 342m4.2 0v20"/>
+<text x="862.4" y="356.5" fill="#CCCCCC" opacity=".6" textLength="126" lengthAdjust="spacingAndGlyphs">graphics memory</text>
+<path fill="none" stroke="#CCCCCC" opacity=".6" d="M1106 342m4.2 0v20"/>
+<path fill="none" stroke="#CCCCCC" opacity=".6" d="M14 362m4.2 0v20"/>
+<path fill="rgb(52,211,153)" d="M30.8 379v-9.38h8.4V379zM39.2 379v-9.38h8.4V379zM47.6 379v-9.38h8.4V379zM56 379v-9.38h8.4V379zM64.4 379v-7.5h8.4V379zM72.8 379v-7.5h8.4V379zM81.2 379v-7.5h8.4V379zM89.6 379v-9.38h8.4V379zM98 379v-9.38h8.4V379zM106.4 379v-9.38h8.4V379zM114.8 379v-11.25h8.4V379zM123.2 379v-11.25h8.4V379zM131.6 379v-11.25h8.4V379zM140 379v-11.25h8.4V379zM148.4 379v-11.25h8.4V379zM156.8 379v-11.25h8.4V379zM165.2 379v-9.38h8.4V379zM173.6 379v-9.38h8.4V379zM182 379v-9.38h8.4V379zM190.4 379v-9.38h8.4V379zM198.8 379v-11.25h8.4V379zM207.2 379v-11.25h8.4V379zM215.6 379v-11.25h8.4V379zM224 379v-11.25h8.4V379zM232.4 379v-9.38h8.4V379zM240.8 379v-9.38h8.4V379zM249.2 379v-9.38h8.4V379zM257.6 379v-9.38h8.4V379z"/>
+<path fill="none" stroke="#CCCCCC" opacity=".6" d="M274.4 362m4.2 0v20"/>
+<path fill="none" stroke="#CCCCCC" opacity=".6" d="M291.2 362m4.2 0v20"/>
+<path fill="rgb(52,211,153)" d="M308 364h235.2v15H308z"/>
+<path fill="none" stroke="#CCCCCC" opacity=".6" d="M551.6 362m4.2 0v20"/>
+<path fill="none" stroke="#CCCCCC" opacity=".6" d="M568.4 362m4.2 0v20"/>
+<path fill="rgb(52,211,153)" d="M585.2 364h235.2v15H585.2z"/>
+<path fill="none" stroke="#CCCCCC" opacity=".6" d="M828.8 362m4.2 0v20"/>
+<path fill="none" stroke="#CCCCCC" opacity=".6" d="M845.6 362m4.2 0v20"/>
+<path fill="rgb(52,211,153)" d="M862.4 364h235.2v15H862.4z"/>
+<path fill="none" stroke="#CCCCCC" opacity=".6" d="M1106 362m4.2 0v20"/>
+<path fill="none" stroke="#CCCCCC" opacity=".6" d="M14 382m4.2 0v6q0 4 4.2 4"/>
+<path fill="none" stroke="#CCCCCC" opacity=".6" d="M22.4 382m0 10h252"/>
+<path fill="none" stroke="#CCCCCC" opacity=".6" d="M274.4 382m4.2 0v6q0 4 -4.2 4"/>
+<path fill="none" stroke="#CCCCCC" opacity=".6" d="M291.2 382m4.2 0v6q0 4 4.2 4"/>
+<path fill="none" stroke="#CCCCCC" opacity=".6" d="M299.6 382m0 10h252"/>
+<path fill="none" stroke="#CCCCCC" opacity=".6" d="M551.6 382m4.2 0v6q0 4 -4.2 4"/>
+<path fill="none" stroke="#CCCCCC" opacity=".6" d="M568.4 382m4.2 0v6q0 4 4.2 4"/>
+<path fill="none" stroke="#CCCCCC" opacity=".6" d="M576.8 382m0 10h252"/>
+<path fill="none" stroke="#CCCCCC" opacity=".6" d="M828.8 382m4.2 0v6q0 4 -4.2 4"/>
+<path fill="none" stroke="#CCCCCC" opacity=".6" d="M845.6 382m4.2 0v6q0 4 4.2 4"/>
+<path fill="none" stroke="#CCCCCC" opacity=".6" d="M854 382m0 10h252"/>
+<path fill="none" stroke="#CCCCCC" opacity=".6" d="M1106 382m4.2 0v6q0 4 -4.2 4"/>
+<text x="14" y="436.5" fill="#CCCCCC" font-weight="700" textLength="142.8" lengthAdjust="spacingAndGlyphs">Finished requests</text>
+<text x="14" y="456.5" fill="#CCCCCC" opacity=".6" textLength="42" lengthAdjust="spacingAndGlyphs">ENDED</text>
+<text x="140" y="456.5" fill="#CCCCCC" opacity=".6" textLength="25.2" lengthAdjust="spacingAndGlyphs">WHY</text>
+<text x="249.2" y="456.5" fill="#CCCCCC" opacity=".6" textLength="50.4" lengthAdjust="spacingAndGlyphs">PROMPT</text>
+<text x="316.4" y="456.5" fill="#CCCCCC" opacity=".6" textLength="50.4" lengthAdjust="spacingAndGlyphs">REUSED</text>
+<text x="392" y="456.5" fill="#CCCCCC" opacity=".6" textLength="50.4" lengthAdjust="spacingAndGlyphs">OUTPUT</text>
+<text x="467.6" y="456.5" fill="#CCCCCC" opacity=".6" textLength="42" lengthAdjust="spacingAndGlyphs">TOK/S</text>
+<text x="534.8" y="456.5" fill="#CCCCCC" opacity=".6" textLength="50.4" lengthAdjust="spacingAndGlyphs">WAITED</text>
+<text x="602" y="456.5" fill="#CCCCCC" opacity=".6" textLength="58.8" lengthAdjust="spacingAndGlyphs">READING</text>
+<text x="677.6" y="456.5" fill="#CCCCCC" opacity=".6" textLength="58.8" lengthAdjust="spacingAndGlyphs">WRITING</text>
+<text x="778.4" y="456.5" fill="#CCCCCC" opacity=".6" textLength="33.6" lengthAdjust="spacingAndGlyphs">TOOK</text>
+<path fill="#CCCCCC" d="M14 462h126.2v20H14z"/>
+<text x="14" y="476.5" fill="#0C0C0C" textLength="67.2" lengthAdjust="spacingAndGlyphs">14:32:06</text>
+<text x="98" y="476.5" fill="#0C0C0C" textLength="16.8" lengthAdjust="spacingAndGlyphs">x2</text>
+<path fill="rgb(52,211,153)" d="M140 462h101v20H140z"/>
+<text x="140" y="476.5" fill="#0C0C0C" textLength="33.6" lengthAdjust="spacingAndGlyphs">stop</text>
+<path fill="#CCCCCC" d="M240.8 462h571.4v20H240.8z"/>
+<text x="249.2" y="476.5" fill="#0C0C0C" textLength="50.4" lengthAdjust="spacingAndGlyphs">75,904</text>
+<text x="341.6" y="476.5" fill="#0C0C0C" textLength="25.2" lengthAdjust="spacingAndGlyphs">95%</text>
+<text x="400.4" y="476.5" fill="#0C0C0C" textLength="42" lengthAdjust="spacingAndGlyphs">1,182</text>
+<text x="476" y="476.5" fill="#0C0C0C" textLength="33.6" lengthAdjust="spacingAndGlyphs">49.9</text>
+<text x="551.6" y="476.5" fill="#0C0C0C" textLength="33.6" lengthAdjust="spacingAndGlyphs">71ms</text>
+<text x="627.2" y="476.5" fill="#0C0C0C" textLength="33.6" lengthAdjust="spacingAndGlyphs">1.0s</text>
+<text x="694.4" y="476.5" fill="#0C0C0C" textLength="42" lengthAdjust="spacingAndGlyphs">23.7s</text>
+<text x="770" y="476.5" fill="#0C0C0C" textLength="42" lengthAdjust="spacingAndGlyphs">24.8s</text>
+<text x="14" y="496.5" fill="#CCCCCC" textLength="67.2" lengthAdjust="spacingAndGlyphs">14:32:00</text>
+<text x="140" y="496.5" fill="rgb(52,211,153)" textLength="33.6" lengthAdjust="spacingAndGlyphs">stop</text>
+<text x="240.8" y="496.5" fill="#CCCCCC" textLength="58.8" lengthAdjust="spacingAndGlyphs">109,964</text>
+<text x="350" y="496.5" fill="#CCCCCC" textLength="16.8" lengthAdjust="spacingAndGlyphs">7%</text>
+<text x="417.2" y="496.5" fill="#CCCCCC" textLength="25.2" lengthAdjust="spacingAndGlyphs">283</text>
+<text x="476" y="496.5" fill="#CCCCCC" textLength="33.6" lengthAdjust="spacingAndGlyphs">56.7</text>
+<text x="551.6" y="496.5" fill="#CCCCCC" textLength="33.6" lengthAdjust="spacingAndGlyphs">87ms</text>
+<text x="618.8" y="496.5" fill="#CCCCCC" textLength="42" lengthAdjust="spacingAndGlyphs">27.0s</text>
+<text x="702.8" y="496.5" fill="#CCCCCC" textLength="33.6" lengthAdjust="spacingAndGlyphs">5.0s</text>
+<text x="770" y="496.5" fill="#CCCCCC" textLength="42" lengthAdjust="spacingAndGlyphs">32.1s</text>
+<text x="14" y="516.5" fill="#CCCCCC" textLength="67.2" lengthAdjust="spacingAndGlyphs">14:31:49</text>
+<text x="98" y="516.5" fill="#CCCCCC" textLength="16.8" lengthAdjust="spacingAndGlyphs">x2</text>
+<text x="140" y="516.5" fill="rgb(52,211,153)" textLength="33.6" lengthAdjust="spacingAndGlyphs">stop</text>
+<text x="240.8" y="516.5" fill="#CCCCCC" textLength="58.8" lengthAdjust="spacingAndGlyphs">116,165</text>
+<text x="341.6" y="516.5" fill="#CCCCCC" textLength="25.2" lengthAdjust="spacingAndGlyphs">97%</text>
+<text x="417.2" y="516.5" fill="#CCCCCC" textLength="25.2" lengthAdjust="spacingAndGlyphs">521</text>
+<text x="476" y="516.5" fill="#CCCCCC" textLength="33.6" lengthAdjust="spacingAndGlyphs">60.7</text>
+<text x="543.2" y="516.5" fill="#CCCCCC" textLength="42" lengthAdjust="spacingAndGlyphs">2.5ms</text>
+<text x="627.2" y="516.5" fill="#CCCCCC" textLength="33.6" lengthAdjust="spacingAndGlyphs">1.1s</text>
+<text x="702.8" y="516.5" fill="#CCCCCC" textLength="33.6" lengthAdjust="spacingAndGlyphs">8.6s</text>
+<text x="778.4" y="516.5" fill="#CCCCCC" textLength="33.6" lengthAdjust="spacingAndGlyphs">9.7s</text>
+<text x="14" y="536.5" fill="#CCCCCC" textLength="67.2" lengthAdjust="spacingAndGlyphs">14:31:45</text>
+<text x="140" y="536.5" fill="rgb(52,211,153)" textLength="33.6" lengthAdjust="spacingAndGlyphs">stop</text>
+<text x="240.8" y="536.5" fill="#CCCCCC" textLength="58.8" lengthAdjust="spacingAndGlyphs">107,862</text>
+<text x="341.6" y="536.5" fill="#CCCCCC" textLength="25.2" lengthAdjust="spacingAndGlyphs">97%</text>
+<text x="400.4" y="536.5" fill="#CCCCCC" textLength="42" lengthAdjust="spacingAndGlyphs">1,171</text>
+<text x="476" y="536.5" fill="#CCCCCC" textLength="33.6" lengthAdjust="spacingAndGlyphs">55.3</text>
+<text x="551.6" y="536.5" fill="#CCCCCC" textLength="33.6" lengthAdjust="spacingAndGlyphs">73ms</text>
+<text x="618.8" y="536.5" fill="#CCCCCC" textLength="42" lengthAdjust="spacingAndGlyphs">794ms</text>
+<text x="694.4" y="536.5" fill="#CCCCCC" textLength="42" lengthAdjust="spacingAndGlyphs">21.2s</text>
+<text x="770" y="536.5" fill="#CCCCCC" textLength="42" lengthAdjust="spacingAndGlyphs">22.1s</text>
+<text x="14" y="556.5" fill="#CCCCCC" textLength="67.2" lengthAdjust="spacingAndGlyphs">14:31:35</text>
+<text x="140" y="556.5" fill="rgb(52,211,153)" textLength="33.6" lengthAdjust="spacingAndGlyphs">stop</text>
+<text x="249.2" y="556.5" fill="#CCCCCC" textLength="50.4" lengthAdjust="spacingAndGlyphs">16,684</text>
+<text x="341.6" y="556.5" fill="#CCCCCC" textLength="25.2" lengthAdjust="spacingAndGlyphs">99%</text>
+<text x="417.2" y="556.5" fill="#CCCCCC" textLength="25.2" lengthAdjust="spacingAndGlyphs">714</text>
+<text x="476" y="556.5" fill="#CCCCCC" textLength="33.6" lengthAdjust="spacingAndGlyphs">52.1</text>
+<text x="551.6" y="556.5" fill="#CCCCCC" textLength="33.6" lengthAdjust="spacingAndGlyphs">32ms</text>
+<text x="618.8" y="556.5" fill="#CCCCCC" textLength="42" lengthAdjust="spacingAndGlyphs">160ms</text>
+<text x="694.4" y="556.5" fill="#CCCCCC" textLength="42" lengthAdjust="spacingAndGlyphs">13.7s</text>
+<text x="770" y="556.5" fill="#CCCCCC" textLength="42" lengthAdjust="spacingAndGlyphs">13.9s</text>
+<text x="14" y="576.5" fill="#CCCCCC" textLength="67.2" lengthAdjust="spacingAndGlyphs">14:31:27</text>
+<text x="140" y="576.5" fill="rgb(52,211,153)" textLength="33.6" lengthAdjust="spacingAndGlyphs">stop</text>
+<text x="249.2" y="576.5" fill="#CCCCCC" textLength="50.4" lengthAdjust="spacingAndGlyphs">42,018</text>
+<text x="341.6" y="576.5" fill="#CCCCCC" textLength="25.2" lengthAdjust="spacingAndGlyphs">93%</text>
+<text x="417.2" y="576.5" fill="#CCCCCC" textLength="25.2" lengthAdjust="spacingAndGlyphs">328</text>
+<text x="476" y="576.5" fill="#CCCCCC" textLength="33.6" lengthAdjust="spacingAndGlyphs">46.4</text>
+<text x="551.6" y="576.5" fill="#CCCCCC" textLength="33.6" lengthAdjust="spacingAndGlyphs">80ms</text>
+<text x="618.8" y="576.5" fill="#CCCCCC" textLength="42" lengthAdjust="spacingAndGlyphs">872ms</text>
+<text x="702.8" y="576.5" fill="#CCCCCC" textLength="33.6" lengthAdjust="spacingAndGlyphs">7.1s</text>
+<text x="778.4" y="576.5" fill="#CCCCCC" textLength="33.6" lengthAdjust="spacingAndGlyphs">8.0s</text>
+<text x="14" y="596.5" fill="#CCCCCC" textLength="67.2" lengthAdjust="spacingAndGlyphs">14:31:13</text>
+<text x="98" y="596.5" fill="#CCCCCC" textLength="16.8" lengthAdjust="spacingAndGlyphs">x2</text>
+<text x="140" y="596.5" fill="rgb(52,211,153)" textLength="33.6" lengthAdjust="spacingAndGlyphs">stop</text>
+<text x="249.2" y="596.5" fill="#CCCCCC" textLength="50.4" lengthAdjust="spacingAndGlyphs">29,335</text>
+<text x="341.6" y="596.5" fill="#CCCCCC" textLength="25.2" lengthAdjust="spacingAndGlyphs">95%</text>
+<text x="417.2" y="596.5" fill="#CCCCCC" textLength="25.2" lengthAdjust="spacingAndGlyphs">350</text>
+<text x="476" y="596.5" fill="#CCCCCC" textLength="33.6" lengthAdjust="spacingAndGlyphs">55.4</text>
+<text x="551.6" y="596.5" fill="#CCCCCC" textLength="33.6" lengthAdjust="spacingAndGlyphs">22ms</text>
+<text x="618.8" y="596.5" fill="#CCCCCC" textLength="42" lengthAdjust="spacingAndGlyphs">397ms</text>
+<text x="702.8" y="596.5" fill="#CCCCCC" textLength="33.6" lengthAdjust="spacingAndGlyphs">6.3s</text>
+<text x="778.4" y="596.5" fill="#CCCCCC" textLength="33.6" lengthAdjust="spacingAndGlyphs">6.7s</text>
+<text x="14" y="616.5" fill="#CCCCCC" textLength="67.2" lengthAdjust="spacingAndGlyphs">14:31:08</text>
+<text x="140" y="616.5" fill="rgb(52,211,153)" textLength="33.6" lengthAdjust="spacingAndGlyphs">stop</text>
+<text x="249.2" y="616.5" fill="#CCCCCC" textLength="50.4" lengthAdjust="spacingAndGlyphs">42,278</text>
+<text x="350" y="616.5" fill="#CCCCCC" textLength="16.8" lengthAdjust="spacingAndGlyphs">7%</text>
+<text x="400.4" y="616.5" fill="#CCCCCC" textLength="42" lengthAdjust="spacingAndGlyphs">1,009</text>
+<text x="476" y="616.5" fill="#CCCCCC" textLength="33.6" lengthAdjust="spacingAndGlyphs">53.6</text>
+<text x="551.6" y="616.5" fill="#CCCCCC" textLength="33.6" lengthAdjust="spacingAndGlyphs">66ms</text>
+<text x="627.2" y="616.5" fill="#CCCCCC" textLength="33.6" lengthAdjust="spacingAndGlyphs">8.1s</text>
+<text x="694.4" y="616.5" fill="#CCCCCC" textLength="42" lengthAdjust="spacingAndGlyphs">18.8s</text>
+<text x="770" y="616.5" fill="#CCCCCC" textLength="42" lengthAdjust="spacingAndGlyphs">27.0s</text>
+<text x="14" y="636.5" fill="#CCCCCC" textLength="67.2" lengthAdjust="spacingAndGlyphs">14:31:03</text>
+<text x="140" y="636.5" fill="rgb(52,211,153)" textLength="33.6" lengthAdjust="spacingAndGlyphs">stop</text>
+<text x="240.8" y="636.5" fill="#CCCCCC" textLength="58.8" lengthAdjust="spacingAndGlyphs">111,306</text>
+<text x="341.6" y="636.5" fill="#CCCCCC" textLength="25.2" lengthAdjust="spacingAndGlyphs">94%</text>
+<text x="417.2" y="636.5" fill="#CCCCCC" textLength="25.2" lengthAdjust="spacingAndGlyphs">585</text>
+<text x="476" y="636.5" fill="#CCCCCC" textLength="33.6" lengthAdjust="spacingAndGlyphs">60.1</text>
+<text x="551.6" y="636.5" fill="#CCCCCC" textLength="33.6" lengthAdjust="spacingAndGlyphs">12ms</text>
+<text x="627.2" y="636.5" fill="#CCCCCC" textLength="33.6" lengthAdjust="spacingAndGlyphs">1.9s</text>
+<text x="702.8" y="636.5" fill="#CCCCCC" textLength="33.6" lengthAdjust="spacingAndGlyphs">9.7s</text>
+<text x="770" y="636.5" fill="#CCCCCC" textLength="42" lengthAdjust="spacingAndGlyphs">11.6s</text>
+<text x="14" y="656.5" fill="#CCCCCC" textLength="67.2" lengthAdjust="spacingAndGlyphs">14:30:51</text>
+<text x="140" y="656.5" fill="rgb(245,197,107)" textLength="50.4" lengthAdjust="spacingAndGlyphs">length</text>
+<text x="249.2" y="656.5" fill="#CCCCCC" textLength="50.4" lengthAdjust="spacingAndGlyphs">29,737</text>
+<text x="341.6" y="656.5" fill="#CCCCCC" textLength="25.2" lengthAdjust="spacingAndGlyphs">99%</text>
+<text x="417.2" y="656.5" fill="#CCCCCC" textLength="25.2" lengthAdjust="spacingAndGlyphs">628</text>
+<text x="476" y="656.5" fill="#CCCCCC" textLength="33.6" lengthAdjust="spacingAndGlyphs">65.1</text>
+<text x="551.6" y="656.5" fill="#CCCCCC" textLength="33.6" lengthAdjust="spacingAndGlyphs">61ms</text>
+<text x="618.8" y="656.5" fill="#CCCCCC" textLength="42" lengthAdjust="spacingAndGlyphs">190ms</text>
+<text x="702.8" y="656.5" fill="#CCCCCC" textLength="33.6" lengthAdjust="spacingAndGlyphs">9.6s</text>
+<text x="778.4" y="656.5" fill="#CCCCCC" textLength="33.6" lengthAdjust="spacingAndGlyphs">9.9s</text>
+<text x="14" y="676.5" fill="#CCCCCC" textLength="67.2" lengthAdjust="spacingAndGlyphs">14:30:44</text>
+<text x="140" y="676.5" fill="rgb(52,211,153)" textLength="33.6" lengthAdjust="spacingAndGlyphs">stop</text>
+<text x="249.2" y="676.5" fill="#CCCCCC" textLength="50.4" lengthAdjust="spacingAndGlyphs">20,126</text>
+<text x="341.6" y="676.5" fill="#CCCCCC" textLength="25.2" lengthAdjust="spacingAndGlyphs">97%</text>
+<text x="400.4" y="676.5" fill="#CCCCCC" textLength="42" lengthAdjust="spacingAndGlyphs">1,194</text>
+<text x="476" y="676.5" fill="#CCCCCC" textLength="33.6" lengthAdjust="spacingAndGlyphs">49.1</text>
+<text x="551.6" y="676.5" fill="#CCCCCC" textLength="33.6" lengthAdjust="spacingAndGlyphs">15ms</text>
+<text x="618.8" y="676.5" fill="#CCCCCC" textLength="42" lengthAdjust="spacingAndGlyphs">235ms</text>
+<text x="694.4" y="676.5" fill="#CCCCCC" textLength="42" lengthAdjust="spacingAndGlyphs">24.3s</text>
+<text x="770" y="676.5" fill="#CCCCCC" textLength="42" lengthAdjust="spacingAndGlyphs">24.6s</text>
+<text x="14" y="696.5" fill="#CCCCCC" textLength="67.2" lengthAdjust="spacingAndGlyphs">14:30:38</text>
+<text x="98" y="696.5" fill="#CCCCCC" textLength="16.8" lengthAdjust="spacingAndGlyphs">x2</text>
+<text x="140" y="696.5" fill="rgb(52,211,153)" textLength="33.6" lengthAdjust="spacingAndGlyphs">stop</text>
+<text x="249.2" y="696.5" fill="#CCCCCC" textLength="50.4" lengthAdjust="spacingAndGlyphs">72,009</text>
+<text x="341.6" y="696.5" fill="#CCCCCC" textLength="25.2" lengthAdjust="spacingAndGlyphs">93%</text>
+<text x="400.4" y="696.5" fill="#CCCCCC" textLength="42" lengthAdjust="spacingAndGlyphs">1,223</text>
+<text x="476" y="696.5" fill="#CCCCCC" textLength="33.6" lengthAdjust="spacingAndGlyphs">47.3</text>
+<text x="551.6" y="696.5" fill="#CCCCCC" textLength="33.6" lengthAdjust="spacingAndGlyphs">80ms</text>
+<text x="627.2" y="696.5" fill="#CCCCCC" textLength="33.6" lengthAdjust="spacingAndGlyphs">1.4s</text>
+<text x="694.4" y="696.5" fill="#CCCCCC" textLength="42" lengthAdjust="spacingAndGlyphs">25.9s</text>
+<text x="770" y="696.5" fill="#CCCCCC" textLength="42" lengthAdjust="spacingAndGlyphs">27.4s</text>
+<text x="14" y="716.5" fill="#CCCCCC" opacity=".6" textLength="75.6" lengthAdjust="spacingAndGlyphs">1-6 views</text>
+<text x="114.8" y="716.5" fill="#CCCCCC" opacity=".6" textLength="75.6" lengthAdjust="spacingAndGlyphs">↑↓ select</text>
+<text x="215.6" y="716.5" fill="#CCCCCC" opacity=".6" textLength="84" lengthAdjust="spacingAndGlyphs">Enter open</text>
+<text x="324.8" y="716.5" fill="#CCCCCC" opacity=".6" textLength="67.2" lengthAdjust="spacingAndGlyphs">/ filter</text>
+<text x="417.2" y="716.5" fill="#CCCCCC" opacity=".6" textLength="100.8" lengthAdjust="spacingAndGlyphs">Space freeze</text>
+<text x="543.2" y="716.5" fill="#CCCCCC" opacity=".6" textLength="50.4" lengthAdjust="spacingAndGlyphs">? help</text>
+<text x="618.8" y="716.5" fill="#CCCCCC" opacity=".6" textLength="50.4" lengthAdjust="spacingAndGlyphs">q quit</text>
+</svg>
