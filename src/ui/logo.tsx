@@ -1,12 +1,12 @@
 import { Box, Text } from 'ink';
-import { TILE } from '../web/logo.js';
+import { BLUE, TILE } from '../web/logo.js';
 
 /** The logo in a few characters, for the title. */
 export const FACE = '(•>';
 
-const COLORS: Record<string, string | undefined> = { T: TILE, K: '#17191C', W: '#FFFFFF', O: '#E8501A' };
+const COLORS: Record<string, string | undefined> = { T: TILE, K: '#17191C', W: '#FFFFFF', O: '#E8501A', B: BLUE };
 
-/** assets/logo.svg as 18×18 pixels: T tile, K body, W face, O beak and feet, "." transparent. */
+/** assets/logo.svg as 18×18 pixels: T tile, K body, W face, O beak and feet, B the long stroke of the V, "." transparent. */
 const PIXELS = [
   '.TTTTTTTTTTTTTTTT.',
   'TTTTTTTTTTTTTTTTTT',
@@ -17,9 +17,9 @@ const PIXELS = [
   'TTTKKWWWWWWWWKKTTT',
   'TTTKKWKWWWWKWKKTTT',
   'TTTKKWKWWWWKWKKTTT',
-  'TTTKKWWOWWWWWKKTTT',
-  'TTTKKWWWOWWKWKKTTT',
-  'TTTKKWWOWKWKWKKTTT',
+  'TTTKKWWOWWKWBKKTTT',
+  'TTTKKWWWOWKWBKKTTT',
+  'TTTKKWWOWWWBWKKTTT',
   'TTTKKWWWWWWWWKKTTT',
   'TTTKKWWWWWWWWKKTTT',
   'TTTKKKKKKKKKKKKTTT',

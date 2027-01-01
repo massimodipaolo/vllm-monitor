@@ -20,7 +20,7 @@ export interface Theme {
 
 /** The first one is the default; `t` goes through them in this order. */
 export const THEMES: Theme[] = [
-  { name: 'vllm', badge: '#7CC7FF', ink: '#0C0C0C', live: '#34D399', reading: '#5AA9FF', warn: '#F5C56B', error: '#F28B82' },
+  { name: 'vllm', badge: '#FFD166', ink: '#0C0C0C', live: '#34D399', reading: '#5AA9FF', warn: '#F5C56B', error: '#F28B82' },
   { name: 'violet', accent: '#A391FF', badge: '#A391FF', ink: '#0C0C0C', live: '#A391FF', reading: '#4CC9D9', warn: '#F5C56B', error: '#F28B82' },
   { name: 'light', accent: '#3F3F46', badge: '#3F3F46', ink: '#FFFFFF', live: '#0C8A60', reading: '#1F6FD1', warn: '#9A6700', error: '#C0362C' },
 ];

@@ -1,4 +1,6 @@
-export const TILE = '#7CC7FF';
+export const TILE = '#FFD166';
+/** The long stroke of the V. */
+export const BLUE = '#2B8FE8';
 
 /**
  * The logo as SVG. The penguin is the one of coolify-tui and ollama-monitor: per project only the tile's colour and what it wears and says change.
@@ -13,7 +15,8 @@ export const logo = (attributes: string) => `<svg xmlns="http://www.w3.org/2000/
     <circle cx="46" cy="52" r="5" fill="#17191C"/>
     <circle cx="74" cy="52" r="5" fill="#17191C"/>
     <path fill="none" stroke="#E8501A" stroke-width="8" stroke-linecap="square" d="M50 65l11 9-11 9"/>
-    <path fill="#17191C" d="M68 80h6v7h-6zM77 80h6v7h-6zM77 70h6v7h-6z"/>
+    <path fill="#17191C" d="M70 69h5.5l4 19h-4z"/>
+    <path fill="${BLUE}" d="M75.5 88h5.5l5-24h-5.5z"/>
   </g>
 </svg>
 `;

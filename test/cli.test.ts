@@ -284,8 +284,8 @@ describe('cli', () => {
       const colors = () => ({ title: color(' (•>', 48), tab: color('[1 Overview]'), live: color('● Generating') });
       await eventually(() => expect(colors()).toEqual({ title: '63;63;70', tab: '63;63;70', live: '12;138;96' }));
       stdin.write('t');
-      // Sky blue, with the live readings in mint; the tab in the terminal's own colour, to be readable on any ground.
-      await eventually(() => expect(colors()).toEqual({ title: '124;199;255', tab: undefined, live: '52;211;153' }));
+      // Yellow, with the live readings in mint; the tab in the terminal's own colour, to be readable on any ground.
+      await eventually(() => expect(colors()).toEqual({ title: '255;209;102', tab: undefined, live: '52;211;153' }));
       stdin.write('t');
       await eventually(() => expect(colors()).toEqual({ title: '163;145;255', tab: '163;145;255', live: '163;145;255' }));
       stdin.write('q');
